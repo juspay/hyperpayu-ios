@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperPayU",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.9.8/HyperPayU.zip",
-            checksum: "91ff0211d4f7ece927d0907a9b99bb211e2a9e12e4987f99a250aec091857bac"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.9.9/HyperPayU.zip",
+            checksum: "2704c7c9d3d780afb34979fd4286f92cf0d8633401e85ff6f0d5b497c580912d"
         ),
         .target(
             name: "HyperPayUDependencies",
